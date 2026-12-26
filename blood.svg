@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="28" viewBox="0 0 124 28" role="img" aria-label="Blood language">
+  <rect x="0.5" y="0.5" width="123" height="27" rx="4" fill="#151318" stroke="#B91C2A"/>
+  <path d="M14 5C11.3 9.3 8 12.8 8 16a6 6 0 0012 0c0-3.2-3.3-6.7-6-11z" fill="#EF3340"/>
+  <text x="28" y="18" fill="#fff" font-family="Verdana,Arial,sans-serif" font-size="11" font-weight="bold">BLOOD</text>
+  <text x="79" y="18" fill="#EF5260" font-family="Verdana,Arial,sans-serif" font-size="10">LANG</text>
+</svg>
